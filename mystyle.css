@@ -1,0 +1,278 @@
+body {
+  background: url(img/img/interlaced.png);
+  background-repeat: repeat;
+  font-family: 'Poppins', sans-serif;
+}
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+.hero-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+.hero .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* Gallery */
+.gallery-img {
+  width: 100%;
+  height: auto; /* seragamkan tinggi */
+  object-fit: cover; /* rapikan meski resolusi beda */
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+.gallery-img:hover {
+  transform: scale(1.05);
+}
+/* Lightbox custom */
+.lightbox {
+  display: none;
+  position: fixed;
+  z-index: 1050;
+  padding-top: 50px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background: rgba(0,0,0,0.8);
+}
+
+.lightbox-content {
+  display: block;
+  margin: auto;
+  max-width: 70%;
+  max-height: 80vh;
+  border-radius: 10px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.5);
+  animation: zoomIn 0.3s ease;
+}
+
+.close {
+  position: absolute;
+  top: 25px;
+  right: 45px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.close:hover {
+  color: #bbb;
+}
+
+/* Animasi zoom */
+@keyframes zoomIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Container gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-auto-rows: 250px; /* tinggi dasar kotak */
+  gap: 15px;
+  margin: 40px auto;
+  max-width: 1200px;
+  padding: 0 15px;
+}
+
+/* Gallery items hidden by default */
+.portfolio-item {
+  display: none;
+  opacity: 0;
+  transform: scale(0.95);
+  transition: all 0.4s ease;
+}
+
+/* Show active items */
+.portfolio-item.active {
+  display: block;
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Image styling */
+.portfolio-item img {
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.portfolio-item img:hover {
+  transform: scale(1.05);
+}
+
+/* Filter button active state */
+.filter-btn.active {
+  background: linear-gradient(45deg, #007bff, #00c6ff);
+  color: white !important;
+  border: none;
+}
+
+.overlay-text {
+  position: absolute;
+  bottom: 10px;
+  left: 15px;
+  color: #fff;
+  background: rgba(0,0,0,0.5);
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+#videos {
+  background: linear-gradient(135deg, #818283, #3c3c3c, #373736);
+  color: white;
+}
+
+.navbar-brand img {
+  border-radius: 50%; /* logo jadi bulat */
+  object-fit: cover;
+}
+.navbar-brand span {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.logo img {
+  filter: brightness(0) invert(1); /* bikin logo jadi putih */
+  height: 40px; /* atur sesuai ukuran navbar */
+}
+
+#contact a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+#contact a:hover {
+  color: #007bff;
+}
+
+#contact i {
+  font-size: 20px;
+  vertical-align: middle;
+}
+
+#contact p {
+  margin: 8px 0;
+}
+
+#contact {
+  padding-bottom: 200px;
+}
+
+#about {
+  background: linear-gradient(135deg, #f8f9fa, #eef3ff);
+  color: #333;
+}
+
+#about h2 {
+  font-weight: 700;
+  font-size: 2.2rem;
+}
+
+#about p {
+  line-height: 1.7;
+  color: #555;
+}
+
+.about-photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-photo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+#about canvas {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+#about strong {
+  color: #007bff;
+}
+
+/* Motivation Section */
+#motivation {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  background-size: 200% 200%;
+  animation: gradientMove 8s ease infinite;
+  color: #fff;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+#motivation h2 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+#motivation p {
+  font-style: italic;
+  font-size: 1.2rem;
+  transition: opacity 1s ease;
+}
+
+#about ul {
+  margin-top: 15px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+#about ul li strong {
+  color: #222;
+}
+
+.nav-link.active {
+  color: #007bff !important;
+  border-bottom: 2px solid #007bff;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link.active {
+  border-bottom: 2px solid #0d6efd;
+  color: #0d6efd !important;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #0d6efd !important;
+}

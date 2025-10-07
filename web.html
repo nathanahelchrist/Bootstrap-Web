@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arrounded</title>
+  <!-- Bootstrap 4 -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="mystyle.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="img/ChatGPT Image 3 Okt 2025, 22.19.58.png" alt="Arrounded Logo" width="40" height="40" class="mr-2">
+      <span>Arrounded</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#videos">Videos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section dengan Video Background -->
+  <header id="home" class="hero d-flex align-items-center text-center text-white">
+    <video autoplay muted loop playsinline class="hero-video">
+      <source src="video/Indonesia  Cinematic Travel Video  Stock Footage - Lucas Veuve (1080p, h264, youtube).mp4" type="video/mp4">
+    </video>
+    <div class="overlay"></div>
+    <div class="container hero-content">
+      <h1 class="display-4">Arrounded</h1>
+      <p class="lead">“Arrounded — where every ending curves into another start”</p>
+      <a href="#gallery" class="btn btn-primary btn-lg">View Gallery</a>
+    </div>
+  </header>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Photo Gallery</h2>
+      <!-- Modal Custom Lightbox -->
+      <div id="lightbox" class="lightbox">
+      <span class="close">&times;</span>
+      <img class="lightbox-content" id="lightbox-img">
+      </div>
+      <!-- Filter Buttons -->
+      <div class="text-center mb-4">
+        <button class="btn btn-outline-primary m-1 filter-btn" data-category="all">All</button>
+        <button class="btn btn-outline-primary m-1 filter-btn" data-category="landscape">Landscape</button>
+        <button class="btn btn-outline-primary m-1 filter-btn" data-category="Food">Food</button>
+        <button class="btn btn-outline-primary m-1 filter-btn" data-category="travel">Travel</button>
+      </div>
+
+      <div class="row">
+        <!--foto places-->
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <div class="position-relative">
+            <img src="img/20250727_061623.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Foto 1">
+          <div class="overlay-text">Mount Bromo</div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/P-2.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel 1">
+          <div class="overlay-text">Candramaya</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/P.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel 2">
+          <div class="overlay-text">Candramaya</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/20240630_102736 (2).jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel 3">
+          <div class="overlay-text">Gunung Kidul Beach</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/20250402_182326.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel 5">
+          <div class="overlay-text">Bali</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/20240713_091534.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel 6">
+          <div class="overlay-text">Segoro Gunung</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/WhatsApp Image 2025-10-03 at 12.07.11.jpeg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel 7">
+          <div class="overlay-text">Mount Merapi</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/WhatsApp Image 2025-10-03 at 12.07.11 (2).jpeg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel 8 ">
+          <div class="overlay-text">Whispering Sands Bromo</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/WhatsApp Image 2025-10-03 at 12.07.11 (1).jpeg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel 9">
+          <div class="overlay-text">Bumi Kayom</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG_20211226_175351_177-01.jpeg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel 9">
+          <div class="overlay-text">Mangengking</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/WhatsApp Image 2025-10-03 at 12.08.40.jpeg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel 9">
+          <div class="overlay-text">Nusa Kitchen Bumi Kayom</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/20250331_055352.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel 9">
+          <div class="overlay-text">Bali Sea</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/20240509_163246.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel 9">
+          <div class="overlay-text">Uma yumcha Manahan</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/20240411_081613.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel 9">
+          <div class="overlay-text">Sekipan Camp</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG_20230903_095004.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">Nampu Beach</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/20240331_095418.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/20240409_113108.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">Mangkunegaran</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/20240509_163246.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG-20240224-WA0148.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">Gatsu Solo Corridor</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG_20231124_120638.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">Lawu Aleternative Path</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG-20240224-WA0141.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">Gatsu Solo Corridor</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG_20240109_211527.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">Makan Daging</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG-20240224-WA0151.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">Gatsu Solo Corridor</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG_20240302_182006.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">Periplus Solo Paragon</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG_20231013_171710.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">ATMI Polytechnic Surakarta</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG_20231111_060407.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">Pasar Ngemplak</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG_20231112_083918.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">Pasar Gedhe</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/20241101_121612.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">Konichiwa Slamet Riyadi</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG_20220419_123441_296.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">SMK St Mikael</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG_20240128_161502_761-01.jpeg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/WhatsApp Image 2025-10-03 at 12.07.09.jpeg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/WhatsApp Image 2025-10-03 at 12.07.10 (1).jpeg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/WhatsApp Image 2025-10-03 at 12.07.10.jpeg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG_0229.JPG" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">Mount Bromo</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG_0245.JPG" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">Mount Bromo</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG_0262.JPG" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">Mount Bromo</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/WhatsApp Image 2025-10-03 at 12.08.40 (1).jpeg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG_0013.JPG" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG_1255.JPG" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG_20230424_064537_264.webp" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">Sekipan Camp</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/20240810_114508.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">Sekar Pizza</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/20250401_094359.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">Bali Beach</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG_20240308_205934.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+          <div class="overlay-text">Pixel Coffe</div>
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/20240319_181029.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item travel active">
+          <img src="img/IMG_20240206_204026.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Travel4 ">
+        </div>
+
+        <!-- Food Foto -->
+         <div class="col-md-4 mb-4 portfolio-item Food active">
+          <img src="img/IMG_0011.JPG" class="img-fluid rounded shadow-sm gallery-img" alt="Food 1">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item Food active">
+          <img src="img/IMG_0459.JPG" class="img-fluid rounded shadow-sm gallery-img" alt="Food 2">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item Food active">
+          <img src="img/IMG_0604.JPG" class="img-fluid rounded shadow-sm gallery-img" alt="Food 3">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item Food active">
+          <img src="img/IMG_0605.JPG" class="img-fluid rounded shadow-sm gallery-img" alt="Food 4">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item Food active">
+          <img src="img/IMG_0636.JPG" class="img-fluid rounded shadow-sm gallery-img" alt="Food 5">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item Food active">
+          <img src="img/IMG_1174.JPG" class="img-fluid rounded shadow-sm gallery-img" alt="Food 6">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item Food active">
+          <img src="img/IMG_1738.JPG" class="img-fluid rounded shadow-sm gallery-img" alt="Food 7">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item Food active">
+          <img src="img/IMG_1739.JPG" class="img-fluid rounded shadow-sm gallery-img" alt="Food 8">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item Food active">
+          <img src="img/IMG_1740.JPG" class="img-fluid rounded shadow-sm gallery-img" alt="Food 9">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item Food active">
+          <img src="img//IMG-20250522-WA0125.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Food 10">
+        </div>
+
+        <!-- Landscape Foto -->
+         <div class="col-md-4 mb-4 portfolio-item landscape active">
+          <img src="img/20250401_135218.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="landscape 1">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item landscape active">
+          <img src="img/IMG_0223.JPG" class="img-fluid rounded shadow-sm gallery-img" alt="landscape 2">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item landscape active">
+          <img src="img/IMG-20250727-WA0035.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="landscape 3">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item landscape active">
+          <img src="img/IMG-20250727-WA0037.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="landscape 4">
+        </div>
+        <div class="col-md-4 mb-4 portfolio-item landscape active">
+          <img src="img/PSX_20190803_180256.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="landscape 5">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Section -->
+  <section id="videos" class="bg-light py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Video Collection</h2>
+      <div class="row">
+        <div class="col-md-8 mx-auto">
+          <div class="embed-responsive embed-responsive-16by9 shadow-sm rounded">
+            <video autoplay muted loop playsinline controls class="w-100 rounded">
+              <source src="video/WhatsApp Video 2025-07-30 at 13.40.49.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+<section id="about" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">About</h2>
+    <p class="lead text-center mb-5">
+      <strong>Arrounded</strong> adalah representasi dari perjalanan yang terus berputar — menangkap momen, tempat, dan suasana yang membentuk cerita visual.
+    </p>
+
+    <div class="row align-items-center">
+      <!-- Foto Profil -->
+<div class="col-md-3 text-center mb-4 mb-md-0">
+  <img src="img/DSCF9420.JPG"
+       alt="Profile Photo"
+       class="about-photo shadow"
+       style="cursor:pointer;"
+       data-toggle="modal"
+       data-target="#profileModal">
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="profileModal" tabindex="-1" role="dialog">
+  <div class="modal-dialog modal-dialog-centered" role="document">
+    <div class="modal-content bg-transparent border-0">
+      <div class="modal-body text-center p-0">
+        <img src="img/DSCF9420.JPG" class="img-fluid rounded shadow-lg" alt="Profile Photo Large">
+      </div>
+    </div>
+  </div>
+</div>
+
+
+      <!-- Deskripsi -->
+      <div class="col-md-5">
+        <h4 class="font-weight-bold">Tentang Saya</h4>
+          <ul class="list-unstyled text-left mt-3">
+            <li><strong>Nama:</strong> Nathanahel</li>
+            <li><strong>Domisili:</strong> Solo, Indonesia</li>
+            <li><strong>Bidang:</strong> Fotografi Alam & Desain Visual</li>
+            <li><strong>Hobi:</strong> Menjelajahi tempat baru, dokumentasi visual, dan eksplorasi urban</li>
+          </ul>
+        <p>
+          Saya adalah seorang penggemar fotografi dan desain visual yang suka mengabadikan 
+          keindahan dalam keseharian. Minat saya meliputi <strong>fotografi alam</strong>, 
+          <strong>urban exploration</strong>, dan <strong>videografi</strong>.
+        </p>
+        <p>
+          Melalui <em>Arrounded</em>, saya ingin berbagi perjalanan yang berputar — dari tempat ke tempat, dari momen ke momen.
+        </p>
+      </div>
+
+      <!-- Grafik -->
+      <div class="col-md-4">
+        <canvas id="aboutChart" width="300" height="200"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Modal untuk gambar -->
+  <div class="modal fade" id="imageModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-transparent border-0">
+        <div class="modal-body p-0 text-center">
+          <img id="modalImage" src="" class="img-fluid rounded">
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Contact Section -->
+  <section id="contact" class="py-5">
+    <div class="container text-center">
+      <h2>Contact Me</h2>
+      <p>Feel free to reach out for collaborations or inquiries.</p>
+       <div class="d-flex flex-column align-items-center">
+      <p><i class="fas fa-envelope text-primary mr-2"></i>
+        <a href="mailto:nathanahel.christian@gmail.com" class="text-dark">nathanahel.christian@gmail.com</a>
+      </p>
+      <p><i class="fab fa-instagram text-danger mr-2"></i>
+        <a href="https://www.instagram.com/nathanahel_c" target="_blank" class="text-dark">nathanahel_c</a>
+      </p>
+      <p><i class="fab fa-x-twitter text-dark mr-2"></i>
+        <a href="https://twitter.com/@Than_Thans" target="_blank" class="text-dark">@Than_Thans</a>
+      </p>
+      <p><i class="fas fa-phone text-success mr-2"></i>
+        <a href="tel:+6282117502561" class="text-dark">+62 821-1750-2561</a>
+      </p>
+    </div>
+    </div>
+  </section>
+
+  <!-- Motivation Section -->
+  <section id="motivation" class="py-5 text-center text-white">
+    <div class="container">
+      <h2 class="mb-4">💫Quote of the day💫</h2>
+      <p id="quote" class="lead"></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-3 text-center">
+    <p>&copy; 2025 Arrounded. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Scripts -->
+   <!-- Lightbox JS -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="coba.js"></script>
+</script>
+</body>
+</html>
